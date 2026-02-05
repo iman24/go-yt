@@ -139,3 +139,7 @@ MIT
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) - TUI framework
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - YouTube downloader
 - [mpv](https://mpv.io/) - Media player
+
+---
+
+**Note:** Proyek ini dikembangkan dengan bantuan AI assistant **Antigravity** oleh Google DeepMind untuk refactoring dan implementasi best practices Go.
